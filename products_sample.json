@@ -1,0 +1,12 @@
+[
+  {
+    "id": "tshirt_001",
+    "name": "White Oversized T-shirt",
+    "category": "Clothing",
+    "price": 150000,
+    "color": ["white", "black", "pink"],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "material": "100% Cotton",
+    "description": "Comfortable oversized tee, perfect for casual wear"
+  }
+]

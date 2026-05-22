@@ -1,0 +1,16 @@
+.env
+.env.local
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.vscode/
+.idea/
+*.log
+build/
+dist/
+.pytest_cache/
+node_modules/
+.streamlit/
