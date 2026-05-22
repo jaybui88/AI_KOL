@@ -1,0 +1,1 @@
+[Comprehensive architecture file - 22 KB]
